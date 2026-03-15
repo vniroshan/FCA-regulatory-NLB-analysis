@@ -1,0 +1,3 @@
+# COBS 19.7.20 (01/06/2022) - Guidance
+
+If the firm was told by the retail client that they already received pensions guidance or regulated advice prior to approaching the firm , and therefore did not need to receive it again, the firm should not record this as an opt out. Instead, they should record this as the retail client having received pensions guidance under COBS 19.7.19R(3) , or under (2) for regulated advice. COBS 19.8 Disclosure of transaction costs and administration charges in connection with workplace pension schemes Interpretation

@@ -1,0 +1,3 @@
+# COBS 4.10.5 (01/11/2007) - Rule
+
+If a firm approves a financial promotion in circumstances in which one or more of the financial promotion rules , or the prohibition on approval of promotions for collective investment schemes in section 240(1) of the Act (Restriction on approval), are expressly disapplied, the approval must be given on terms that it is limited to those circumstances.

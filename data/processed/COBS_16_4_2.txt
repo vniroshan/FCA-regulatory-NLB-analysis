@@ -1,0 +1,3 @@
+# COBS 16.4.2 (03/01/2018) - Rule
+
+A firm must include the following information in a statement of client assets referred to under this section: (1) details of all the designated investment s or client money held by the firm for the client at the end of the period covered by the statement; (2) the extent to which any client designated investment s or client money have been the subject of securities financing transactions ; and (3) the extent of any benefit that has accrued to the client by virtue of participation in any securities financing transactions , and the basis on which that benefit has accrued.

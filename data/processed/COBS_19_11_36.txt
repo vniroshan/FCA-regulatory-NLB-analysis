@@ -1,0 +1,3 @@
+# COBS 19.11.36 (30/03/2023) - Guidance
+
+The operational information which may be requested by the Money and Pensions Service includes, but is not limited to, information set out in COBS 19.11.35R . Failure to comply with a request by the FCA or Money and Pensions Service is likely to be considered a breach of FCA Principle 11 or COBS 19.11.5R and in significant cases might be considered a breach of the threshold conditions .

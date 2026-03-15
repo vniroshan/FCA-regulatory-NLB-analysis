@@ -1,0 +1,3 @@
+# COBS 9.1.6 (01/01/2021) - Guidance
+
+If a rule implemented a requirement of the IDD , a Note (  Note:  ) follows the rule indicating which provision was being implemented. COBS 2.1 (acting honestly fairly and professionally), COBS 2.6 (additional insurance distribution obligations, COBS 4 (communicating with clients), COBS 6 (information about the firm, its services and remuneration) and COBS 14 (product information) contains contain further rules which implemented the IDD Related rules

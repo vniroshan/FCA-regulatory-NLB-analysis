@@ -1,0 +1,3 @@
+# COBS 21.2.1A (01/01/2016) - Rule
+
+An insurer must not contract to provide benefits under linked long-term contracts of insurance that are determined wholly or partly, directly or indirectly, by reference to fluctuations in any index or wholly or partly by reference to the value of, or the income from, or fluctuations in the value of, property other than in accordance with the rules in this section.

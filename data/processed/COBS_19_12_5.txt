@@ -1,0 +1,3 @@
+# COBS 19.12.5 (01/12/2023) - Rule
+
+COBS 19.12.10R to COBS 19.12.22G do not apply in relation to a non-workplace pension where the firm has determined, on reasonable grounds, that the retail client : (1) has received or will receive, either as part of transactional or ongoing advice, a personal recommendation in relation to the investment of their contributions to, or assets in, the non-workplace pension ; or (2) has appointed an investment manager in relation to the investment of the retail client's contributions to, or assets in, the non-workplace pension .

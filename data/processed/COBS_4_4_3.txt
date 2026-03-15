@@ -1,0 +1,3 @@
+# COBS 4.4.3 (30/04/2011) - Rule
+
+To ensure that a firm pays due regard to the information needs of its clients , and communicates information to them in a way which is clear, fair and not misleading with respect to the activity of issuing electronic money , a firm must ensure that, in good time before the firm issues electronic money to a person , it has been communicated to that person on paper or in another durable medium that the compensation scheme does not cover claims made in connection with issuing electronic money . COBS 4.5 Communicating with retail clients (non-MiFID provisions)

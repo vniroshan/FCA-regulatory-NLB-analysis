@@ -1,0 +1,3 @@
+# COBS 4.5.16 (30/09/2020) - Rule
+
+(1) This rule applies to any financial promotion relating to a FIIA except the FIIA s prospectus . (2) A firm must ensure that the following risk warning is given:  [Name of fund] invests in assets that may at times be hard to sell. This means that there may be occasions when you experience a delay or receive less than you might otherwise expect when selling your investment. For more information on risks, see the prospectus and key investor information document.  (3) If the financial promotion is a non-real time financial promotion , a firm must ensure that the risk warning is prominently placed in the financial promotion in a font size that is at least equal to the predominant font size used throughout the communication.

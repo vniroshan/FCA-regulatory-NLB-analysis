@@ -1,0 +1,3 @@
+# COBS 11.2.7 (03/01/2018) - Rule
+
+Where a firm executes an order on behalf of a retail client , the best possible result must be determined in terms of the total consideration, representing the price of the financial instrument and the costs related to execution, which must include all expenses incurred by the client which are directly related to the execution of the order, including execution venue fees, clearing and settlement fees and any other fees paid to third parties involved in the execution of the order.

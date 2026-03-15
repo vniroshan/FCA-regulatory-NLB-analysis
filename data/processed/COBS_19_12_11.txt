@@ -1,0 +1,3 @@
+# COBS 19.12.11 (01/12/2023) - Rule
+
+A firm must not: (1) offer more than one default option to each retail client ; or (2) make the decision as to which default option to offer to each retail client by depending on the retail client's answers to questions set out in a pre-purchase questioning tool or a filtering tool.

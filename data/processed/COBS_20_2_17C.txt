@@ -1,0 +1,3 @@
+# COBS 20.2.17C (01/01/2016) - Rule
+
+A firm must not make a distribution from a with-profits fund , unless: (1) if it is not a Solvency II firm , the whole of the cost of that distribution can be met without eliminating the regulatory surplus in that with-profits fund ; and (2) if it is a Solvency II firm : (a) the whole of the cost of that distribution can be met without eliminating the with-profits fund surplus in that with-profits fund ; and (b) following any distribution that is made to meet a liability for which allowance has been made in technical provisions or other liabilities the firm is able to demonstrate that it reasonably expects to be able to continue to comply with the requirements in COBS 20.1A.5 R (Governance arrangements for the with-profits fund).

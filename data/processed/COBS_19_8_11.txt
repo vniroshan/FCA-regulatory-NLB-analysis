@@ -1,0 +1,3 @@
+# COBS 19.8.11 (03/01/2018) - Rule
+
+Where an order is split into multiple orders ( child orders ) in the same investment and transmitted on the same day, the arrival price of the first child order must be used as the arrival price of all subsequent child orders on that day. Arrival Price (AP): supplemental provision for initial public offerings, placings and other issuance of securities

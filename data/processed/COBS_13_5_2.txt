@@ -1,0 +1,3 @@
+# COBS 13.5.2 (01/01/2018) - Rule
+
+(1) A firm that communicates a projection for a packaged product which falls within (2) must ensure that the projection is either a standardised deterministic projection or a stochastic projection in accordance with COBS 13 Annex 2 . (2) This rule applies to a packaged product which is: (a) not a financial instrument or an in-force packaged product ; and (b) either: (i) a non- PRIIP packaged product for which a key features illustration is not required to be provided; or (ii) a PRIIP where the projection is not in the key information document .

@@ -1,0 +1,3 @@
+# COBS 20.2.34 (01/11/2007) - Guidance
+
+Where assets from outside a with-profits fund are made available to support that fund (and there is no ambiguity in the criteria governing any repayment obligations to the support provider), a firm should manage the fund disregarding the liability to repay those assets, at least in so far as that is necessary for its policyholders to be treated fairly. Support arrangements

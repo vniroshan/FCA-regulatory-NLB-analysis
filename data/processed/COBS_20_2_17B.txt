@@ -1,0 +1,3 @@
+# COBS 20.2.17B (01/04/2012) - Guidance
+
+An example of the application of COBS 20.2.17A R , without limitation to its scope generally, is where a firm reduces, for any reason, the amounts of a bonus or of bonus units added to policies in force. The firm should treat this as effectively a  negative distribution , calculated by making the same assumptions regarding discount rates and other relevant factors as would be used for positive bonus additions. The amount so calculated should then be taken into account in ensuring that the amount distributed to policyholders from a with-profits fund is not less than the required percentage for the purposes of COBS 20.2.17 R .

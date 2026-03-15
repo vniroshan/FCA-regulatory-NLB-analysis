@@ -1,0 +1,3 @@
+# COBS 20.2.17A (01/04/2012) - Rule
+
+(1) Where a firm adjusts the amounts distributed to policyholders , either by market value reduction or otherwise, in a way that would result in a distribution to policyholders of less than the required percentage , taking both the relevant distributions and the adjustment into account, then the firm must apply a proportionate adjustment to amounts distributed to shareholders so that the distribution to policyholders will not be less than the required percentage . (2) The adjustments referred to in (1) include but are not limited to a situation where such an adjustment has the effect of retrospectively reducing past policyholder distributions.

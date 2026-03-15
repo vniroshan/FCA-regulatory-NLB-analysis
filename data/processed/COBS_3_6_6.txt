@@ -1,0 +1,3 @@
+# COBS 3.6.6 (03/01/2018) - Rule
+
+A firm may obtain a prospective counterparty's confirmation that it agrees to be treated as an eligible counterparty either in the form of a general agreement or in respect of each individual transaction. [ Note: second paragraph of article 30(3) of MiFID ] COBS 3.7 Providing clients with a higher level of protection

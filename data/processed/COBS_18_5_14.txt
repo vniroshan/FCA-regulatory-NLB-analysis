@@ -1,0 +1,3 @@
+# COBS 18.5.14 (22/07/2013) - Rule
+
+A small authorised UK AIFM of an unauthorised AIF or a residual CIS operator must make a copy of any periodic statement it has provided in accordance with the requirement to prepare and issue periodic statements to investors in the fund . The record must be retained for a minimum period of three years.

@@ -1,0 +1,3 @@
+# COBS 11.3.2A (23/10/2025) - Rule
+
+A firm must, when carrying out client orders: (1) ensure that orders executed on behalf of clients are promptly and accurately recorded and allocated; (2) carry out otherwise comparable client orders sequentially and promptly unless the characteristics of the order or prevailing market conditions make this impracticable, or the interests of the client require otherwise; (3) inform a retail client about any material difficulty relevant to the proper carrying out of orders promptly upon becoming aware of the difficulty.

@@ -1,0 +1,3 @@
+# COBS 4.5.15 (07/05/2019) - Rule
+
+COBS 4.5.12R to COBS 4.5.14R do not apply in respect of any reference to a comparator benchmark that is not identified in the prospectus of the relevant scheme when that reference appears in a communication that is: (1) used exclusively in the course of a personal visit, telephone conversation or other interactive dialogue; or (2) in response to a specific unsolicited request by a client for past performance to be compared with a particular comparator benchmark . Funds investing in inherently illiquid assets (FIIAs)

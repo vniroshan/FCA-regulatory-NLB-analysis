@@ -1,0 +1,3 @@
+# COBS 9.6.11 (01/11/2007) - Rule
+
+(1) If a firm starts the sales process for a stakeholder product that is not a deposit-based stakeholder product , it must not depart from that process unless it has advised the retail client that it will not provide basic advice on stakeholder products during the period of departure. A firm that does that must not provide basic advice during the departure period. (2) Before a firm returns to the sales process for stakeholder products , it must tell the retail client that that process is about to recommence. Suitability of recommendations

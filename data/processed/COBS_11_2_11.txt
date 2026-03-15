@@ -1,0 +1,3 @@
+# COBS 11.2.11 (03/01/2018) - Guidance
+
+The obligation to deliver best execution for a retail client where there are competing execution venues is not intended to require a firm to compare the results that would be achieved for its client on the basis of its own execution policy and its own commissions and fees, with results that might be achieved for the same client by any other firm on the basis of a different execution policy or a different structure of commissions or fees. Nor is it intended to require a firm to compare the differences in its own commissions which are attributable to differences in the nature of the services that the firm provides to clients .

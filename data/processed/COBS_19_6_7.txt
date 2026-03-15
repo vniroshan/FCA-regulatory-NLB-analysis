@@ -1,0 +1,3 @@
+# COBS 19.6.7 (06/04/2015) - Rule
+
+This is the table referred to in COBS 19.6.6 R . Contribution percentage charge rate (%) Accrued rights charge rate (%) 1 or lower 0.6 Higher than 1 but no higher than 2 0.5 Higher than 2 but no higher than 2.5 0.4 Flat-fee charge ( ) Accrued rights charge rate (%) 10 or less 0.6 More than 10 but no more than 20 0.5 More than 20 but no more than 25 0.4 Compliance with the restrictions on charges

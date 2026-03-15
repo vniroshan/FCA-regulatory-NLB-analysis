@@ -1,0 +1,3 @@
+# COBS 2.4.10 (01/11/2007) - Rule
+
+In the case of business that is not MiFID or equivalent third country business , if a rule in COBS or CASS requires information to be sent to a client , a firm need not send that information so long as it takes reasonable steps to establish that it has been or will be supplied by another person . COBS 2.5 Optional additional products Restriction on marketing or providing an optional product for which a fee is payable

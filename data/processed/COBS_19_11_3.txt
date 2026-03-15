@@ -1,0 +1,3 @@
+# COBS 19.11.3 (30/03/2023) - Guidance
+
+This section specifies the requirements placed on an operator of a relevant pension scheme to: (1) register with the Money and Pensions Service ; (2) connect with the MaPS dashboards digital architecture ; (3) provide and facilitate the provision of sufficient information in response to pensions dashboard find requests and pensions dashboard view requests ; and (4) comply with pensions dashboard standards and have regard to pensions dashboard guidance as appropriate.

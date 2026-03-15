@@ -1,0 +1,3 @@
+# COBS 11.2.19 (03/01/2018) - Rule
+
+(1) Whenever there is a specific instruction from the client , the firm must execute the order following the specific instruction. (2) A firm satisfies its obligation under this section to take all reasonable steps to obtain the best possible result for a client to the extent that it executes an order, or a specific aspect of an order, following specific instructions from the client relating to the order or the specific aspect of the order.

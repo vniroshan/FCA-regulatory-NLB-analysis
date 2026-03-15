@@ -1,0 +1,3 @@
+# COBS 19.11.8 (30/03/2023) - Rule
+
+A firm must: (1) register with the Money and Pensions Service having regard to pensions dashboard guidance relating to connection; (2) ensure that it is, and remains, connected to the MaPS dashboards digital architecture : (a) in compliance with the pensions dashboard standards relating to: (i) connection and security standards; (ii) technical standards; and (b) having carried out the steps in the pensions dashboard guidance relating to connection or any alternative steps the firm has taken to achieve the same result; and (3) make and maintain a record of how it has complied with (2)(b) for at least 6 years from the end of the calendar year to which the information relates. Responding to find requests and the matching process

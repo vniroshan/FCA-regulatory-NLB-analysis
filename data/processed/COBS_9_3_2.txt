@@ -1,0 +1,3 @@
+# COBS 9.3.2 (03/01/2018) - Guidance
+
+(1) A series of transactions that are each suitable when viewed in isolation may be unsuitable if the recommendation or the decisions to trade are made with a frequency that is not in the best interests of the client . (2) A firm should have regard to the client's agreed investment strategy in determining the frequency of transactions. This would include, for example, the need to switch a client within or between packaged products . [deleted] Income withdrawals, short-term annuities and uncrystallised funds pension lump sum payments

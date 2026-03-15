@@ -1,0 +1,3 @@
+# COBS 19.1.8 (01/10/2020) - Guidance
+
+If a firm provides a suitability report to a retail client in accordance with COBS 9.4.2AR it should include: (1) a summary of the advantages and disadvantages of its personal recommendation ; (2) an analysis of the financial implications (if the recommendation is to opt-out); (2A) a summary of the key outcomes from the appropriate pension transfer analysis (if the recommendation is to transfer or convert); and (3) a summary of any other material information.

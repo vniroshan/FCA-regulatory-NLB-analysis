@@ -1,0 +1,3 @@
+# COBS 13.4.5 (23/10/2025) - Guidance
+
+Although there may be no obligation to include a projection in a key features illustration , where a firm chooses to include one, it should: (1) comply with the requirements in this section unless the projection relates to an investment that is a financial instrument ; or (2) where the projection relates to a financial instrument , comply with either: (a) the requirements in COBS 4.5A.14R where the firm is carrying on MiFID, equivalent third country or optional exemption business ; or (b) the requirements in COBS 4.6.7R where the firm is not carrying on MiFID, equivalent third country or optional exemption business . Summary key information for income withdrawal or lump sum withdrawal

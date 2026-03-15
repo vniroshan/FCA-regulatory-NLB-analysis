@@ -1,0 +1,3 @@
+# COBS 9.4.7 (01/10/2018) - Rule
+
+The suitability report must, at least: (1) specify, on the basis of the information obtained from the client , the client's demands and needs; (2) explain why the firm has concluded that the recommended transaction is suitable for the client having regard to the information provided by the client ; (3) explain any possible disadvantages of the transaction for the client ; and (4) in the case of a life policy , include a personalised recommendation explaining why a particular life policy would best meet the client s demands and needs. [ Note: first and third paragraphs of article 20(1) of the IDD ]

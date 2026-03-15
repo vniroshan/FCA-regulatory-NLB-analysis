@@ -1,0 +1,3 @@
+# COBS 15.1.2 (01/10/2020) - Rule
+
+In this section: (a)  pension transfer  means a transaction, resulting from the decision of a retail client who is an individual to require a transfer payment of benefits from a pension scheme to: (i) benefits under a non-occupational pension scheme; or (ii) (for transfers from a non-occupational pension scheme) benefits under a defined contribution occupational pension scheme ; (b)  non-occupational pension scheme  means a stakeholder pension scheme , a personal pension scheme or a deferred annuity contract; and (c)  pension scheme  means an occupational pension scheme or a non-occupational pension scheme. COBS 15.2 The right to cancel Cancellable contracts

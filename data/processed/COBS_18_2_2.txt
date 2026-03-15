@@ -1,0 +1,3 @@
+# COBS 18.2.2 (01/10/2018) - Guidance
+
+The provisions of COBS in the table are unlikely to be relevant to any energy market activity or oil market activity carried on by a firm which is MiFID or equivalent third country business : COBS Description 5 Distance communications 7 Insurance distribution 13 Preparing product information 14.2 Providing product information to clients 15 Cancellation 17 Claims handling for long-term care insurance 18.1 Trustee firms' regime 18.3 Corporate finance business 18.4 Stock lending activity 19 Pensions - supplementary provisions 20 With-profits Energy market activity and oil market activity - non-MiFID business

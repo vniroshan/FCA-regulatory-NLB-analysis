@@ -1,0 +1,3 @@
+# COBS 4.5.12 (01/12/2021) - Rule
+
+Subject to COBS 4.5.13R , an authorised fund manager must include in any communication about an authorised fund to which this rule applies: (1) a short explanation, in terms consistent with the relevant prospectus , of the choice and use of every target benchmark , constraining benchmark or comparator benchmark used in relation to the scheme ; or (2) where no target benchmark , constraining benchmark or comparator benchmark is referred to in the prospectus , a statement to that effect and a short explanation of how investors can assess the performance of the scheme .

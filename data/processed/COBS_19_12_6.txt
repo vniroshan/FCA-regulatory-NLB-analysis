@@ -1,0 +1,3 @@
+# COBS 19.12.6 (01/12/2023) - Guidance
+
+A firm will not have reasonable grounds to determine that a retail client has received, or will receive, a personal recommendation for the purpose of COBS 19.12.5R(1) if the determination is based solely on information that: (1) is over 12 months old; (2) the retail client is in, or transferring from, an advised product; or (3) the retail client provides remuneration to an adviser in relation to other investments . Application of cash warning rules

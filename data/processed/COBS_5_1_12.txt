@@ -1,0 +1,3 @@
+# COBS 5.1.12 (01/11/2007) - Rule
+
+In the case of a voice telephony communication, and subject to the explicit consent of the consumer , only the abbreviated distance marketing information ( COBS 5 Annex 2R ) needs to be provided during that communication. However, a firm must still provide the distance marketing information ( COBS 5 Annex 1R ) on a durable medium available and accessible to the consumer in good time before the consumer is bound by any distance contract or offer, unless another exception applies. [ Note: articles 3(3)(b) and 5(1) of the Distance Marketing Directive ] Exception: means of distance communication not enabling disclosure

@@ -1,0 +1,3 @@
+# COBS 19.4.11 (10/10/2016) - Rule
+
+A firm must not provide a key features illustration to a retail client for a pension decumulation product, excluding a small lump sum payment , unless: (1) it is required to provide the client with the key features illustration in accordance with the rules on providing product information to clients ( COBS 14.2.1R ); (2) without prompting by the firm , the client requests the key features illustration ; (3) it includes a key features illustration for each of the pension decumulation product options that it offers; or (4) it includes multiple key features illustrations as indicative representations of each of the pension decumulation product options that it offers. Communications about annuity options

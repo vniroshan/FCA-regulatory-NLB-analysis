@@ -1,0 +1,3 @@
+# COBS 2.4.2 (01/01/2021) - Guidance
+
+This section is not relevant to, nor does it affect: (1) the question of who is the firm s counterparty for prudential purposes; or (2) any obligation a firm may owe to any other person under the general law; or (3) any obligation imposed on a firm by article 26 of MiFIR or MiFID RTS 22. Agent as client

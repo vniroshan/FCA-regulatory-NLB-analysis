@@ -1,0 +1,3 @@
+# COBS 3.1.3 (01/11/2007) - Rule
+
+The sections in this chapter on general notifications ( COBS 3.3 ) and policies, procedures and records ( COBS 3.8 ) do not apply in relation to a firm that is neither: (1) conducting designated investment business ; nor (2) in the case of MiFID or equivalent third country business providing an ancillary service that does not constitute designated investment business . Mixed business

@@ -1,0 +1,3 @@
+# COBS 19.5.2 (06/04/2020) - Rule
+
+A firm (Firm A) must establish an IGC , unless: (1) Firm A has established a governance advisory arrangement in accordance with COBS 19.5.3R ; or (2) another firm in Firm A s group has already established an IGC under this section, and Firm A has made arrangements with that IGC to cover a relevant scheme operated by Firm A or a pathway investment offered by Firm A. Governance advisory arrangements

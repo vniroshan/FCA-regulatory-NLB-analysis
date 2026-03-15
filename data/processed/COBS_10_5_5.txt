@@ -1,0 +1,3 @@
+# COBS 10.5.5 (01/01/2021) - Guidance
+
+The circumstances in which valuation systems will be independent of the issuer (see COBS 10.4.1 R (3)(b) ) include where they are overseen by a depositary that is regulated as a provider of depositary services in a the United Kingdom . COBS 10.6 When a firm need not assess appropriateness

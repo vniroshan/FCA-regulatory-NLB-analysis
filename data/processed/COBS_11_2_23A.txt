@@ -1,0 +1,3 @@
+# COBS 11.2.23A (01/01/2021) - Rule
+
+A full-scope UK AIFM must make available appropriate information on its execution policy required under article 27(3) of the AIFMD level 2 regulation (Execution of decisions to deal on behalf of the managed AIF) and on any material changes to that policy to the investors in of each AIF it manages.

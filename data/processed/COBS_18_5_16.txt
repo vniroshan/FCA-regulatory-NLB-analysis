@@ -1,0 +1,3 @@
+# COBS 18.5.16 (01/11/2007) - Guidance
+
+Examples of uncovered open positions include: (1) selling a call option on an investment not held in the portfolio; (2) unsettled sales of call options on currency in amounts greater than the portfolio's holding of that currency in cash or in readily realisable investments denominated in that currency; and (3) transactions having the effect of selling an index to an amount greater than the portfolio's holdings of investments included in that index.

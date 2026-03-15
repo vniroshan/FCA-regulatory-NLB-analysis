@@ -1,0 +1,3 @@
+# COBS 2.3.12A (06/04/2016) - Guidance
+
+Where a retail investment product provider or operator of an electronic system in relation to lending , or its associate , provides credit to a retail client of a firm making personal recommendations in relation to retail investment products or P2P agreements or giving advice, or providing services, to an employer in connection with a group personal pension scheme or group stakeholder pension scheme , this may create an indirect benefit for the firm and, to the extent that this is relevant, the provider of retail investment products or operator of an electronic system in relation to lending may need to consider the examples in COBS 2.3.12E as if it had provided the credit to the firm .

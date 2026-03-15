@@ -1,0 +1,3 @@
+# COBS 19.11.31 (30/03/2023) - Rule
+
+Where an element of value data that a firm is required to provide is not returned on time: (1) the firm must provide a reason for the delay (in particular if there is a system error or a delay in calculation), in accordance with pensions dashboard standards relating to data; and (2) the giving of a reason under (1) does not excuse the firm from the requirement to provide the element of value data . Value data   illustration date and contextual information

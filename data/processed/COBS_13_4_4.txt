@@ -1,0 +1,3 @@
+# COBS 13.4.4 (06/04/2017) - Rule
+
+There is no requirement under COBS 13.4.1 R to include a projection in a key features illustration : (1) for a single premium life policy bought as a pure investment product, a product with benefits that do not depend on future investment returns or any other product if it is reasonable to believe that a retail client will not need one to be able to make an informed decision about whether to invest; or (2) if the product is a life policy that will be held in a CTF or sold with basic advice (unless the policy is a stakeholder pension scheme ); or (3) if a retail client proposes to withdraw the funds in full from their, personal pension scheme stakeholder pension scheme or drawdown pension reducing the value of their rights to zero.

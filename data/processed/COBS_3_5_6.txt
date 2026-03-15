@@ -1,0 +1,3 @@
+# COBS 3.5.6 (03/01/2018) - Rule
+
+Before deciding to accept a request for re-categorisation as an elective professional client a firm must take all reasonable steps to ensure that the client requesting to be treated as an elective professional client satisfies the qualitative test and, where applicable, the relevant quantitative test. [ Note: second paragraph of section II.2 of annex II to MiFID ]

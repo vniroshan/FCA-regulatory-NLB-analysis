@@ -1,0 +1,3 @@
+# COBS 18.5.3C (03/01/2018) - Rule
+
+COBS 18 Annex 1 does not apply in relation to an AIF or CIS which in accordance with its core investment policy: (1) does not generally invest in financial instruments that can be: (a) registered in a financial instruments account opened in the books of a depositary ; or (b) physically delivered to the depositary ; or (2) generally invests in issuers or non-listed companies to potentially acquire control over such companies, either individually or jointly with other funds . Modification of best execution

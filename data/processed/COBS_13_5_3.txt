@@ -1,0 +1,3 @@
+# COBS 13.5.3 (23/10/2025) - Rule
+
+A firm that communicates a projection of benefits for a packaged product which is not a financial instrument , as part of a combined projection where other benefits being projected include those for a financial instrument or structured deposit , is not required to comply with the projection rules in COBS 13.4 , COBS 13.5 and COBS 13 Annex 2 to the extent that the combined projection complies with the future performance requirements in either: (1) COBS 4.5A.14R where the firm is carrying on MiFID, equivalent third country or optional exemption business ; or (2) COBS 4.6.7R where the firm is not carrying on MiFID, equivalent third country or optional exemption business .

@@ -1,0 +1,3 @@
+# COBS 16.4.3 (03/01/2018) - Rule
+
+In cases where the portfolio of a client includes the proceeds of one or more unsettled transactions, the information in a statement provided under this section may be based either on the trade date or the settlement date, provided that the same basis is applied consistently to all such information in the statement.

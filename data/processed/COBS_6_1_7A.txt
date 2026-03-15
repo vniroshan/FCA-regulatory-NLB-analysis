@@ -1,0 +1,3 @@
+# COBS 6.1.7A (01/12/2014) - Guidance
+
+Firms subject to either or both the custody rules and the client money rules are reminded of the information requirements concerning custody assets and client money in CASS 9.3 (Prime brokerage agreement disclosure annex) and CASS 9.4 (Information to clients concerning custody assets and client money). Information about costs and associated charges

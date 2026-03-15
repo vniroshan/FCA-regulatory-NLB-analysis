@@ -1,0 +1,3 @@
+# COBS 5.1.9 (01/11/2007) - Rule
+
+If there is no initial service agreement but the successive operations or separate operations of the same nature performed over time are performed between the same contractual parties, the distance marketing disclosure rules ( COBS 5.1.1 R to COBS 5.1.4 R ) will only apply: (1) when the first operation is performed; and (2) if no operation of the same nature is performed for more than a year, when the next operation is performed (the next operation being deemed the first in a new series of operations). [ Note: recital 16 and article 1(2) of the Distance Marketing Directive ]

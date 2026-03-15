@@ -1,0 +1,3 @@
+# COBS 19.12.4 (01/12/2023) - Rule
+
+COBS 19.12.10R to COBS 19.12.22G do not apply where an operator starts treating a retail client's workplace pension arrangements as a non-workplace pension after the retail client has become a deferred member of the relevant qualifying scheme , so long as the firm does not offer, distribute or promote to the retail client any investments or platform services other than those available in connection with the former workplace pension arrangements, including the default arrangement and any investments available on a self-select basis. Exclusion from default option rules in relation to advised clients

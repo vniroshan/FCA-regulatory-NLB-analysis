@@ -1,0 +1,3 @@
+# COBS 4.6.3 (01/11/2007) - Guidance
+
+The obligations relating to describing performance should be interpreted in the light of their purpose and in a way that is appropriate and proportionate taking into account the means of communication and the information the communication is intended to convey. For example, a periodic statement in relation to managing investments that is sent in accordance with the rules on reporting information to clients (see COBS 16 ) may include past performance as its most prominent feature.

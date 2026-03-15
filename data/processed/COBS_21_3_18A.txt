@@ -1,0 +1,3 @@
+# COBS 21.3.18A (03/07/2023) - Rule
+
+The assessment in COBS 21.3.16R(2) , in relation to a linked fund which is included in an individual pension arrangement under a qualifying scheme in circumstances where the member self-selects the linked assets , must include ensuring that the total exposure of that individual pension arrangement to conditional permitted long-term asset funds is not greater than the higher of: (1) the exposure to conditional permitted long-term asset funds and/or conditional permitted illiquid assets which would be considered suitable and appropriate if that member were invested only in the qualifying scheme s default arrangement ; or (2) 10% of the total value of the benefits in that individual pension arrangement under the qualifying scheme .

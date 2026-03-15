@@ -1,0 +1,3 @@
+# COBS 6.1.15 (03/01/2018) - Guidance
+
+(1) A firm need not treat each of several transactions in respect of the same type of financial instrument as a new or different service and so does not need to comply with the disclosure rules in this chapter in relation to each transaction. (2) But a firm should ensure that the client has received all relevant information in relation to a subsequent transaction, such as details of product charges that differ from those disclosed in respect of a previous transaction. Compensation information

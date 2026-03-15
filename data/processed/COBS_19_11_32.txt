@@ -1,0 +1,3 @@
+# COBS 19.11.32 (30/03/2023) - Rule
+
+The value data must: (1) be from: (a) a pension benefits statement provided to the relevant pension scheme member within the last 13 months , even if the values in that pension benefits statement were calculated more than 13 months ago, and whether or not such a calculation was done in response to an earlier pensions dashboard view request ; or (b) a calculation performed for the relevant pension scheme member within the last 12 months , whether or not such a calculation was done in response to an earlier pensions dashboard view request ; and (2) have the same illustration date . Contextual information

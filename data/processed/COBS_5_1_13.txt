@@ -1,0 +1,3 @@
+# COBS 5.1.13 (01/11/2007) - Rule
+
+A firm may provide the distance marketing information ( COBS 5 Annex 1R ) and the contractual terms and conditions in a durable medium immediately after the conclusion of a distance contract , if the contract has been concluded at a consumer's request using a means of distance communication that does not enable the provision of that information in that form in good time before the consumer is bound by any distance contract or offer. [ Note: article 5(2) of the Distance Marketing Directive ] Exception: contracts for payment services

@@ -1,0 +1,3 @@
+# COBS 19.10.14 (01/02/2021) - Rule
+
+The first step is to ask the retail client how they want to select the investment for their drawdown fund from the following options: (1) use the investment pathways (option 1); (2) select investments without using the investment pathways (option 2); or (3) (where applicable) remain invested in their current investments (option 3).

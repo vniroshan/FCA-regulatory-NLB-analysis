@@ -1,0 +1,3 @@
+# COBS 11.4.3A (23/10/2025) - Rule
+
+A client limit order in respect of shares admitted to trading on a regulated market or traded on a trading venue which have not been immediately executed under prevailing market conditions as referred to in COBS 11.4.1R is considered available to the public when the investment firm has submitted the order for execution to a regulated market or a MTF or the order has been published by a person authorised to provide data reporting services under the DRS Regulations and can be easily executed as soon as market conditions allow.

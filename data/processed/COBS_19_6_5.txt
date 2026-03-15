@@ -1,0 +1,3 @@
+# COBS 19.6.5 (06/04/2015) - Guidance
+
+The effect of COBS 19.6.4R (2)(c) is that a firm may not seek express agreement from a member to charges in excess of the limits for services which are obligatory under law, or form part of the core operation of the scheme. Such core services include, for example, designing and implementing an investment strategy, investing contributions to the scheme (to the extent that this would incur administration charges ), holding investments relating to scheme members and transferring a member s accrued rights into or out of a default arrangement .

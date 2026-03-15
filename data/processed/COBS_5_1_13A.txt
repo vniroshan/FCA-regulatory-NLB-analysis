@@ -1,0 +1,3 @@
+# COBS 5.1.13A (01/11/2009) - Rule
+
+Where a distance contract is also a contract for payment services to which the Payment Services Regulations apply, a firm is required to provide to the consumer only the information specified in rows 7 to 12, 15, 16 and 20 of COBS 5 Annex 1 R . [ Note: article 4(5) of the Distance Marketing Directive ]

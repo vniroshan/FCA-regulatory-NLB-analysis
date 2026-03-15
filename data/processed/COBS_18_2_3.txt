@@ -1,0 +1,3 @@
+# COBS 18.2.3 (03/01/2018) - Rule
+
+Only the COBS provisions in the table apply to energy market activity or oil market activity carried on by a firm which is not: (1) MiFID or equivalent third country business ; or (2) energy market activity or oil market activity set out in COBS 18.2.4 R . COBS Description 1 Application 2.1.1 Acting honestly, fairly and professionally 2.4 Agent as client and reliance on others 3 Client categorisation 4 Communication to clients including financial promotions, but only in relation to communicating or approving a financial promotion 5.2 E-commerce 12 Investment research and non-independent research 16.2 Occasional reporting Energy market activity and oil market activity - dealings with or through authorised persons

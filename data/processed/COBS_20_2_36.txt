@@ -1,0 +1,3 @@
+# COBS 20.2.36 (01/01/2016) - Rule
+
+A firm , other than a Solvency II firm , must not: (1) use with-profits assets to finance the purchase of a strategic investment , directly or by or through a connected person ; or (2) retain an investment referred to in (1); unless its governing body is satisfied, so far as it reasonably can be, and can demonstrate, that the purchase or retention is likely to have no adverse effect on the interests of its with-profits policyholders whose policies are written into the relevant fund.

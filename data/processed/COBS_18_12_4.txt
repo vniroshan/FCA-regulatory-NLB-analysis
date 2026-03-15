@@ -1,0 +1,3 @@
+# COBS 18.12.4 (09/12/2019) - Rule
+
+In the remainder of this section: (1) references to a P2P agreement include non-P2P agreements included in a P2P portfolio ; (2) unless the context otherwise requires, references to  lender  also include a prospective lender; (3) a firm is treated as having determined the price of a P2P agreement in cases other than where the lender and the borrower have entered into a genuine negotiation to determine the price of that P2P agreement ; and (4) references to repayment refer to repayment of capital or payment of interest or other charges (excluding any charge for non-compliance with a P2P agreement ). Credit risk assessment

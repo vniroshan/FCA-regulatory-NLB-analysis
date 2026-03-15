@@ -1,0 +1,3 @@
+# COBS 9.6.15 (01/11/2007) - Rule
+
+Notwithstanding COBS 9.6.14R (2) a firm may provide the summary sheet ( COBS 9.6.14R (2) ) as soon as reasonably practicable after the conclusion of the contract if the client asks it to do so, or the contract will be concluded using a means of distance communication that does not enable the provision of the summary sheet in a durable medium before the conclusion of the contract, but only if the firm : (1) reads the summary sheet to the client before it concludes the contract; and (2) sends the summary sheet to the client as soon as practicable after the conclusion of the contract. Concluding the contract

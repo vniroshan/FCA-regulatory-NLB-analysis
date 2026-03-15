@@ -1,0 +1,3 @@
+# COBS 6.4.5 (31/12/2012) - Rule
+
+(1) A firm must make the disclosure required by the rule on disclosure of commission or equivalent ( COBS 6.4.3 R ) as close as practicable to the time that it sells or arranges the sale of a packaged product . (2) The firm must make the disclosure: (a) in a durable medium ; or (b) when a retail client does not make a written application to enter into a transaction, orally. In these circumstances, the firm must give written confirmation as soon as possible after the date of the transaction, and in any event within five business days .

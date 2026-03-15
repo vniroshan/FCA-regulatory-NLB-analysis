@@ -1,0 +1,3 @@
+# COBS 4.1.6 (03/01/2018) - Guidance
+
+Approving a financial promotion without communicating it (which includes causing it to be communicated) is not MiFID, equivalent third country or optional exemption business . Communicating a financial promotion to a person , such as a corporate finance contact or a venture capital contact , who is not a client within the meaning of COBS 3.2.1 R (1) , COBS 3.2.1 R (2) or COBS 3.2.1 R (4) in respect of the MiFID, equivalent third country or optional exemption business to which the financial promotion relates, is also not MiFID, equivalent third country or optional exemption business . Further guidance on what amounts to MiFID business may be found in PERG 13 .

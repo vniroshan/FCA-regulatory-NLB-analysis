@@ -1,0 +1,3 @@
+# COBS 19.11.34 (30/03/2023) - Rule
+
+A firm must be in a position to provide operational information : (a) to the FCA when requested to do so by the FCA ; or (b) to the Money and Pensions Service when requested to do so by the Money and Pensions Service , in accordance with pensions dashboard standards relating to reporting.

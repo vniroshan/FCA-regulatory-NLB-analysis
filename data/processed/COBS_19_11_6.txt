@@ -1,0 +1,3 @@
+# COBS 19.11.6 (30/03/2023) - Rule
+
+In compliance with the service and operational pensions dashboard standards , a firm must notify the Money and Pensions Service as soon as possible once it becomes aware of any of the following issues: (1) connection state changes, such as scheduled downtime or maintenance; (2) systemic issues, such as cyber-attacks that could affect the security of the MaPS pensions dashboards ecosystem ; and (3) changes in connection arrangements.

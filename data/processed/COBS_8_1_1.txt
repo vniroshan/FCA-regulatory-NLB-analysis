@@ -1,0 +1,3 @@
+# COBS 8.1.1 (01/10/2018) - Rule
+
+(1) This chapter applies to a firm in relation to designated investment business carried on for a retail client . (2) [deleted] (3) But this chapter does not apply to: (a) a firm in relation to its MiFID, equivalent third country or optional exemption business ; or (b) subject to (3A), a firm to the extent that it is effecting contracts of insurance in relation to a life policy issued or to be issued by the firm as principal. (3A) COBS 8.1.4R and COBS 8.1.5R apply to a firm carrying on insurance distribution in relation to insurance-based investment products for any client . Providing a client agreement

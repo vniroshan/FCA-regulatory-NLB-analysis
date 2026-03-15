@@ -1,0 +1,3 @@
+# COBS 11.2.1 (01/01/2021) - Rule
+
+A firm must take all reasonable steps to obtain, when executing orders, the best possible result for its clients taking into account the execution factors . [ Note : The Committee of European Securities Regulators ( CESR ) has issued a Question and Answer paper on best execution under the first Markets in Financial Instruments Directive (MiFID I, 2004/39/EU). This paper also incorporates the European Commission's response to CESR's questions regarding the scope of the best execution obligations under MiFID I. See  CESR Questions & Answers: Best Execution under MiFID , May 2007, Ref: CESR/07-320] Application of best execution obligation

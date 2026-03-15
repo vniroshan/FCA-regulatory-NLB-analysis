@@ -1,0 +1,3 @@
+# COBS 11.2.27 (03/01/2018) - Rule
+
+A firm must monitor the effectiveness of its order execution arrangements and execution policy in order to identify and, where appropriate, correct any deficiencies. In particular, it must assess, on a regular basis, whether the execution venues included in the order execution policy provide for the best possible result for the client or whether it needs to make changes to its execution arrangements. The firm must notify clients of any material changes to their order execution arrangements or execution policy. Review of the order execution policy

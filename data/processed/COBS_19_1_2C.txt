@@ -1,0 +1,3 @@
+# COBS 19.1.2C (01/10/2018) - Rule
+
+COBS 19.1.1-AR and COBS 19.1.2BR do not preclude a firm from preparing other forms of the analysis (for example, stochastic cashflow modelling) which are relevant to making a personal recommendation to the retail client , as long as projected outcomes at the 50th percentile are no less conservative than if the analysis had been prepared in accordance with COBS 19 Annex 4A and COBS 19 Annex 4C .

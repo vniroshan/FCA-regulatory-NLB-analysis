@@ -1,0 +1,3 @@
+# COBS 21.3.19 (04/03/2020) - Rule
+
+Where a linked fund is invested in any conditional permitted link , no more than 35% of the gross assets of the linked fund , when aggregated together, can be invested in: (1) permitted scheme interests in (b)(v) of the Glossary definition of that term; and (2) conditional permitted links .

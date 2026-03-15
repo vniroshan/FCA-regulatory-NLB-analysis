@@ -1,0 +1,3 @@
+# COBS 19.8.20 (03/01/2018) - Rule
+
+The firm must aggregate and disclose, separately, the following transaction costs for each arrangement or investment and period to which the request relates: (1) the sum of the transaction costs for buy and sell transactions factoring in anti-dilution mechanisms (see COBS 19.8.21R ); and (2) the sum of the transaction costs for lending and borrowing transactions. Treatment of anti-dilution mechanisms

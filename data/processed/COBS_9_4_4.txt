@@ -1,0 +1,3 @@
+# COBS 9.4.4 (01/10/2020) - Rule
+
+A firm must provide the suitability report to the client : (1) in the case of a life policy , before the contract is concluded; (2) in the case of a personal pension scheme or stakeholder pension scheme that is not a life policy , where the rules on cancellation ( COBS 15 ) require notification of the right to cancel, no later than the fourteenth day after the contract is concluded; (2A) in the case of a pension transfer or pension conversion , in good time before the transaction is effected; or (3) in any other case, when or as soon as possible after the transaction is effected or executed. [ Note: first and third paragraphs of article 20(1) of the IDD ]

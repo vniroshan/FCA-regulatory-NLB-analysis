@@ -1,0 +1,3 @@
+# COBS 19.6.6 (06/04/2015) - Rule
+
+The limits on administration charges are as follows: (1) for a qualifying scheme which uses only an accrued rights charge , 0.75% of the value of those accrued rights; (2) for a qualifying scheme which uses a combination charge scheme : (a) for the flat-fee charge element,  25 annually; (b) for the contribution percentage charge element, 2.5% of the contributions annually; (c) for the associated accrued rights charge , the limits as set out in column 2 of the table in COBS 19.6.7 R .

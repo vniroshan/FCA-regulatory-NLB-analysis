@@ -1,0 +1,3 @@
+# COBS 21.3.19A (03/07/2023) - Rule
+
+The gross assets that a linked fund invests in conditional permitted long-term asset funds (when included in a qualifying scheme ) or conditional permitted illiquid assets (when included in the default arrangement of a qualifying scheme ) must not be included in any part of the calculation when working out whether the limit set out in COBS 21.3.19R has been exceeded.

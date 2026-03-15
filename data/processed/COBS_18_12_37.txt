@@ -1,0 +1,3 @@
+# COBS 18.12.37 (09/12/2019) - Rule
+
+(1) A firm must notify a lender if they receive payment from a contingency fund . (2) This notification must state the amount paid to the lender from the contingency fund . (3) This notification must be provided either: (a) at the time the payment is made; or (b) on an aggregated basis at least once every three months . Contingency funds: information about how the fund is performing

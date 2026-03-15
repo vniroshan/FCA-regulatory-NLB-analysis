@@ -1,0 +1,3 @@
+# COBS 19.10.8 (01/02/2021) - Rule
+
+Subject to COBS 19.10.10R , a firm must take the steps in this section when a retail client requests to: (1) designate some, or all, of the sums or assets in their pension scheme to a drawdown fund; or (2) transfer sums or assets already in drawdown into a drawdown arrangement provided by the firm .

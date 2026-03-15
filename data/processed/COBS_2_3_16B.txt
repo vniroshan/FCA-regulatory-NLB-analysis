@@ -1,0 +1,3 @@
+# COBS 2.3.16B (01/10/2020) - Rule
+
+The guidance on reasonable non-monetary benefits in COBS 2.3.14G to COBS 2.3.16AG does not apply to a firm which: (1) makes personal recommendations to retail clients in relation to retail investment products , pension transfers , pension conversions , pension opt-outs or P2P agreements , and to which COBS 6.1A (Adviser charging and remuneration) applies; or (2) is a retail investment product provider, a platform service provider or a firm which is an operator of an electronic system in relation to lending to which COBS 6.1B (Retail investment product provider, operator of an electronic system relating to lending, and platform service provider requirements relating to adviser charging and remuneration) applies.

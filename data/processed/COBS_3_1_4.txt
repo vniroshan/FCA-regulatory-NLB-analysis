@@ -1,0 +1,3 @@
+# COBS 3.1.4 (23/10/2025) - Rule
+
+If a firm conducts business for a client involving both: (1) MiFID or equivalent third country business ; and (2) other regulated activities subject to this chapter; it must categorise that client for such business in accordance with the provisions in this chapter that apply to MiFID or equivalent third country business .

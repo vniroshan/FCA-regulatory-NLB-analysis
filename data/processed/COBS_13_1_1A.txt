@@ -1,0 +1,3 @@
+# COBS 13.1.1A (01/01/2021) - Guidance
+
+(1) The PRIIPs Regulation requires the manufacturer of a PRIIP to draw up a key information document in accordance with the PRIIPs Regulation before that PRIIP is made available to retail investors (as defined in the PRIIPs Regulation ) in the United Kingdom . [ Note: article 5 of the PRIIPs Regulation ] (2) Since the PRIIPs Regulation imposes requirements in relation to the preparation of product information for PRIIPs , the rules in COBS 13.1 to COBS 13.4 do not apply to a firm in relation to the manufacture of a PRIIP (except where applicable to Solvency II Directive information ). COBS 13.5 and COBS 13.6 continue to apply where relevant. Application of the PRIIPs regulation to funds

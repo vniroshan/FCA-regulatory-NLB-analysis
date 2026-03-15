@@ -1,0 +1,3 @@
+# COBS 14.2.4 (01/11/2007) - Rule
+
+When a firm provides a document or information in accordance with the rules in this section, it must not do anything that might reasonably cause a retail client to be mistaken about the identity of the firm that has produced, or will produce, the product. Exception to the provision rules: key features documents and key investor information documents

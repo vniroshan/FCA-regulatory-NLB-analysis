@@ -1,0 +1,3 @@
+# COBS 20.2.11 (01/11/2007) - Guidance
+
+A firm may use its own methodology to calculate surrender payments, but it should have good reason to believe that its methodology produces a result which, in aggregate across all similar policies, is not less than the result of the prescribed asset share methodology . A firm might, for example, test the surrender payments on a suitable range of specimen with-profits policies .

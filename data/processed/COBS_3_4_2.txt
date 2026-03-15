@@ -1,0 +1,3 @@
+# COBS 3.4.2 (01/11/2007) - Rule
+
+If a firm provides services relating to a CTF (except for a personal recommendation relating to a contribution to a CTF ), the firm's client is a retail client even if it would otherwise be categorised as a professional client or an eligible counterparty under this chapter. COBS 3.5 Professional clients

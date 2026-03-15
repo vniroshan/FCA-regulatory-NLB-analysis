@@ -1,0 +1,3 @@
+# COBS 19.12.2 (01/12/2023) - Rule
+
+COBS 19.12.10R to COBS 19.12.22G apply to an operator of a non-workplace pension scheme that: (1) offers, distributes or promotes investments , or promotes platform services that distribute investments , in relation to their inclusion in a non-workplace pension of the operator ; or (2) accepts, for inclusion in a non-workplace pension , investments which are offered, distributed or promoted by another person where that other person , or another person connected to it, also arranges for the retail client to enter into the non-workplace pension with the operator .

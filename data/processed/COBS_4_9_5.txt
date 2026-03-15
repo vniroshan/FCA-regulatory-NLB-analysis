@@ -1,0 +1,3 @@
+# COBS 4.9.5 (01/11/2007) - Rule
+
+A financial promotion for an overseas long-term insurer , which has no establishment in the United Kingdom , must include: (1) the full name of the overseas long-term insurer , the country where it is registered, and, if different, the country where its head office is situated; (2) a prominent statement that 'holders of policies issued by the company will not be protected by the Financial Services Compensation Scheme if the company becomes unable to meet its liabilities to them'; and (3) if any trustee, investment manager or United Kingdom agent of the overseas long-term insurer is named which is not independent of the overseas long-term insurer , a prominent statement of that fact.

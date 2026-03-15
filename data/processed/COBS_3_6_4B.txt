@@ -1,0 +1,3 @@
+# COBS 3.6.4B (23/10/2025) - Rule
+
+If a client requests to be treated as an eligible counterparty , in accordance with COBS 3.6.4R or COBS 3.6.4AR , the following procedure must be followed: (1) the firm shall provide the client with a clear written warning of the consequences for the client of such a request, including the protections they may lose; (2) the client must confirm in writing: (a) the request to be treated as an eligible counterparty either generally or in respect of one or more services or a transaction or type of transaction or product; and (b) that they are aware of the consequences of the protections they may lose as a result of the request.

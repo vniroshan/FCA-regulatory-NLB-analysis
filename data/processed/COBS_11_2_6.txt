@@ -1,0 +1,3 @@
+# COBS 11.2.6 (03/01/2018) - Rule
+
+When executing a client order, a firm must take into account the following criteria for determining the relative importance of the execution factors : (1) the characteristics of the client including the categorisation of the client as retail or professional; (2) the characteristics of the client order; (3) the characteristics of financial instruments that are the subject of that order; and (4) the characteristics of the execution venues to which that order can be directed. (5) [deleted] instrument constituting the fund . Role of price

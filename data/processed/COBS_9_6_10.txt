@@ -1,0 +1,3 @@
+# COBS 9.6.10 (01/11/2007) - Rule
+
+When a firm gives basic advice it must not: (1) describe or recommend a stakeholder product outside the firm's range ; or (2) describe or recommend a smoothed linked long term stakeholder product ; or (3) describe fund choice, or recommend a particular fund, if a stakeholder product offers a choice of funds; or (4) recommend the level of contributions required to be made to a stakeholder pension scheme to achieve a specific income in retirement; or (5) recommend or agree that a client makes a contribution to an ISA which exceeds the HM Revenue & Customs ISA limits.

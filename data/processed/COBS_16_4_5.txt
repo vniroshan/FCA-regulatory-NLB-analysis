@@ -1,0 +1,3 @@
+# COBS 16.4.5 (01/11/2007) - Guidance
+
+In reporting to a client in accordance with this section, a firm should consider whether to provide details of any assets loaned or charged including: (1) which investments (if any) were at the end of the relevant period loaned to any third party and which investments (if any) were at that date charged to secure borrowings made on behalf of the portfolio; and (2) the aggregate of any interest payments made and income received during the period in respect of loans or borrowings made during that period

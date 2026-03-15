@@ -1,0 +1,3 @@
+# COBS 16.6.3 (01/01/2016) - Rule
+
+If a life policy entered into on or after 1 July 1994 provides for the payment of bonuses and the amounts of bonuses are unspecified, the long-term insurer must, in every calendar year except the first, either: (1) notify the policyholder in writing of the amount of any bonus which has become payable under the contract, and which has not previously been notified under this rule ; or (2) give the policyholder in writing sufficient information to enable him to determine the amount of any such bonus. [ Note: in respect of (1), article 185(5) of the Solvency II Directive ]

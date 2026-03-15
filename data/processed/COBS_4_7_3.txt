@@ -1,0 +1,3 @@
+# COBS 4.7.3 (01/01/2018) - Guidance
+
+(1) COBS 4.7.1R (2) allows a firm to communicate a direct offer financial promotion that does not contain all the information required by COBS 4.7.1R (1) , if the firm can demonstrate that the client has referred to the required information before the client makes or accepts an offer in response to the direct offer financial promotion . (2) A firm communicating or approving a direct offer financial promotion may also be subject to: (a) the rules on providing product information in COBS 14.2 , including the exceptions in COBS 14.2.5R to 14.2.9R ; and (b) the requirement in the PRIIPs Regulation to provide a key information document .

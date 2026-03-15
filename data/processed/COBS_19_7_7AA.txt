@@ -1,0 +1,3 @@
+# COBS 19.7.7AA (02/04/2024) - Guidance
+
+The effect of COBS 19.7.7R(6) is to include any transfers of rights (other than rights in respect of non- flexible benefits ) accrued so long as either the transferring arrangement or the receiving arrangement is a personal pension scheme . This would, for example, include a retail client consolidating some or all of their pension arrangements where the consolidation involves a transfer from or to a personal pension scheme . Pension transfer to access pension savings

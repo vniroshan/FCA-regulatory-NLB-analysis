@@ -1,0 +1,3 @@
+# COBS 20.2.32B (01/01/2016) - Guidance
+
+Loans to a connected person using assets in a with-profits fund should be considered as investments of assets within the with-profits fund . As such, a Solvency II firm will need to ensure that: (1) such loans comply with the PRA Rulebook: Solvency II Firms: Investments having regard to COBS 20.2.35B G ; and (2) where there is a conflict of interests, in the reasonable opinion of the firm's senior management, they are in the best interests of the with-profits policyholders in the relevant with-profits fund . Contingent loans and other forms of support for the with-profits fund

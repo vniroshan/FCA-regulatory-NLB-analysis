@@ -1,0 +1,3 @@
+# COBS 18.2.8 (01/11/2007) - Rule
+
+To provide best execution, a firm must: (1) take reasonable care to ascertain the price which is the best available for the customer order in the relevant market at the time for transactions of the kind and size concerned; and (2) execute the customer order at a price which is no less advantageous to the customer , unless the firm has taken reasonable steps to ensure that it would be in the customer's best interests not to do so.

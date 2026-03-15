@@ -1,0 +1,3 @@
+# COBS 3.7.3A (23/10/2025) - Rule
+
+A firm may, either on its own initiative or at the request of the client concerned, treat that client : (1) as a professional client or retail client where that client might otherwise be classified as an eligible counterparty pursuant to COBS 3.6.2R ; or (2) as a retail client where that client is considered a professional client pursuant to COBS 3.5.2R .

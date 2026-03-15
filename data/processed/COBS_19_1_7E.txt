@@ -1,0 +1,3 @@
+# COBS 19.1.7E (01/10/2020) - Rule
+
+Where the firm that has given advice to a retail client is asked by a firm arranging a pension transfer or pension conversion that is within the scope of the requirement in section 48 of the Pension Schemes Act 2015 to: (a) provide a confirmation that the retail client has received a personal recommendation in accordance with the requirements of COBS 19.1 (and that it was not abridged advice ); and (b) if the client has received a personal recommendation, confirm whether or not the recommendation was to transfer or convert, the advising firm must provide the requested information to the firm arranging a pension transfer or pension conversion as soon as reasonably practicable. Suitability reports

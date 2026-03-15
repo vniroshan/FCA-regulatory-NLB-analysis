@@ -1,0 +1,3 @@
+# COBS 11.2.20 (03/01/2018) - Guidance
+
+When a firm executes an order following specific instructions from the client , it should be treated as having satisfied its best execution obligations only in respect of the part or aspect of the order to which the client instructions relate. The fact that the client has given specific instructions which cover one part or aspect of the order should not be treated as releasing the firm from its best execution obligations in respect of any other parts or aspects of the client order that are not covered by such instructions.

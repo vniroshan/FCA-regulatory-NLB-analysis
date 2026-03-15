@@ -1,0 +1,3 @@
+# COBS 11.2.10 (03/01/2018) - Rule
+
+For the purposes of delivering best execution for a retail client where there is more than one competing venue to execute an order for a financial instrument , in order to assess and compare the results for the client that would be achieved by executing the order on each of the execution venues listed in the firm's order execution policy that is capable of executing that order, the firm's own commissions and costs for executing the order on each of the eligible execution venues must be taken into account in that assessment.

@@ -1,0 +1,3 @@
+# COBS 20.2.9 (01/11/2007) - Rule
+
+If a firm has approved a plan to make deductions from asset share, it must ensure that its planned deductions do not change unless justified by changes in the business or economic environment, or changes in the nature of the firm's liabilities as a result of policyholders exercising options in their policies .

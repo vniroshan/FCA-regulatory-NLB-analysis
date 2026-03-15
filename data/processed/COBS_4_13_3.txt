@@ -1,0 +1,3 @@
+# COBS 4.13.3 (01/01/2021) - Rule
+
+A firm must ensure that a marketing communication (other than a key investor information document ) relating to a feeder UCITS contains a statement that the feeder UCITS permanently invests at least 85% in value of its assets in units of its master UCITS . [ Note: article 63(4) of the UCITS Directive ] COBS 4.15 Promotion of OFR recognised schemes Application

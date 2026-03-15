@@ -1,0 +1,3 @@
+# COBS 11.2.14 (03/01/2018) - Rule
+
+A firm must establish and implement effective arrangements for complying with the obligation to take all reasonable steps to obtain the best possible result for its clients . In particular, the firm must establish and implement an order execution policy to allow it to obtain, for its client orders, the best possible result in accordance with that obligation.

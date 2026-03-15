@@ -1,0 +1,3 @@
+# COBS 19.9.7A (01/11/2019) - Guidance
+
+An example of where a firm may need to provide a warning of the kind referred to in COBS 19.9.7R(8) is where a retail client ( R ) is seeking an annuity of  5,000 and the lowest purchase price for such an annuity is  100,000. If R s entitlement to a guaranteed annuity rate can be used to provide R with an annuity of  15,000, albeit at a cost of  200,000, the firm should warn R of this possibility. Where applicable, such a warning should be included in the relevant template and may also be given orally.

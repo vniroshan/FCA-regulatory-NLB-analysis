@@ -1,0 +1,3 @@
+# COBS 19.9.8 (26/11/2021) - Guidance
+
+When a firm is required to generate a market-leading pension annuity quote it may use: (1) the facility on the MoneyHelper website available on ; or (2) software, or any other means, that will enable the firm to search for, obtain and compare pension annuities available to the retail client from across all of the pension annuity market. Requirement to provide another firm with information pursuant to COBS 19.9.4R(7) and COBS 19.9.7R

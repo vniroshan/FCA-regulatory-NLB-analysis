@@ -1,0 +1,3 @@
+# COBS 6.1.11 (03/01/2018) - Rule
+
+(1) A firm must provide a client with the information required by this section in good time before the provision of designated investment business unless otherwise provided by this rule . (2) A firm may instead provide that information immediately after starting to provide designated investment business if: (a) the firm was unable to comply with (1) because, at the request of the client , the agreement was concluded using a means of distance communication which prevented the firm from doing so; and (b) in any case where the rule on voice telephony communications ( COBS 5.1.12 R ) does not otherwise apply, the firm complies with that rule in relation to the client , as if that client were a consumer .

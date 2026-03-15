@@ -1,0 +1,3 @@
+# COBS 19.8.16 (03/01/2018) - Rule
+
+A firm must determine the execution price as the price at which a transaction is executed including all charges, commissions, taxes and other payments associated with the transaction, directly or indirectly, where those payments are made from the assets of the arrangement or of any investment in which the arrangement is directly or indirectly invested. Calculation of transaction costs for lending and borrowing transactions

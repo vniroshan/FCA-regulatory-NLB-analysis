@@ -1,0 +1,3 @@
+# COBS 4.1.7B (04/02/2019) - Guidance
+
+(1) The KII Regulation specifies in an exhaustive manner the form and content of the key investor information document for a UCITS scheme . (2) The form and content of a NURS-KII document is specified by COLL 4.7.3AR (Form and content of a NURS-KII document) and in COLL Appendix 2R (Modifications to the KII Regulation for KII-compliant NURS). [ Note: see article 3(1) of the KII Regulation ] Who? What? Application to registered persons promoting qualifying cryptoassets

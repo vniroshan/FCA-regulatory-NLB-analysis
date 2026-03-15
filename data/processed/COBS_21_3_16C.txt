@@ -1,0 +1,3 @@
+# COBS 21.3.16C (03/07/2023) - Guidance
+
+For COBS 21.3.16R(-1)(b) it would be reasonable for an insurer to rely on assessments carried out by a person who is not a firm where: (1) this is properly done by or for an occupational pension scheme trustee or otherwise where the person has a legal responsibility to the policyholder who is a natural person to assess appropriateness; (2) the insurer has the necessary systems and controls to determine how the assessment assists the insurer to comply with COBS 21.3.16AR ; and (3) where there is not another firm that has (or could) carry out an appropriateness assessment that the firm is able to rely on.

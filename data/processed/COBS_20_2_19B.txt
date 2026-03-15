@@ -1,0 +1,3 @@
+# COBS 20.2.19B (01/01/2016) - Rule
+
+(1) The  pre-notification to policyholder minimum  referred to in COBS 20.2.19A R is as follows: where a is the total amount available for with-profits distribution in the with-profits fund in question at the time of the most recent previous distribution; b is the amount of the most recent previous distribution to with-profits policyholders ; and c is the total amount available for with-profits distribution in relation to the proposed distribution. (2) The  after the event notification to policyholder minimum  referred to in COBS 20.2.19A R is as follows: where a , b and c have the same meaning as in (1). (3) The calculations in (1) and (2) must be determined by actuarial investigation .

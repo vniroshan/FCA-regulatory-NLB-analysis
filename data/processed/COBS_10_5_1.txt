@@ -1,0 +1,3 @@
+# COBS 10.5.1 (03/01/2018) - Guidance
+
+A service should be considered to be provided at the initiative of a client (see COBS 10.4.1 R (1)(a) ) unless the client demands it in response to a personalised communication from or on behalf of the firm to that particular client which contains an invitation or is intended to influence the client in respect of a specific financial instrument or specific transaction.

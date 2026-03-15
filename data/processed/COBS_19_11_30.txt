@@ -1,0 +1,3 @@
+# COBS 19.11.30 (30/03/2023) - Rule
+
+Where a pensions dashboard view request is issued by a pensions dashboard service in respect of a relevant pension scheme member within 12 months of the end of that member s first full calendar year, the firm must meet the requirements of COBS 19.11.23R , COBS 19.11.29R , COBS 19.11.32R and COBS 19.11.33R as soon as practicable, and no later than the sooner of: (1) the point at which the first pension benefits statement has been produced for the relevant pension scheme member ; or (2) 12 months after the end of the relevant pension scheme member s first full calendar year.

@@ -1,0 +1,3 @@
+# COBS 11.2.15 (03/01/2018) - Rule
+
+The order execution policy must include, in respect of each class of financial instruments , information on the different execution venues where the firm executes its client orders and the factors affecting the choice of execution venue . It must at least include those execution venues that enable the firm to obtain on a consistent basis the best possible result for the execution of client orders.

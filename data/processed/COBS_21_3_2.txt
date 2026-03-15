@@ -1,0 +1,3 @@
+# COBS 21.3.2 (04/03/2020) - Guidance
+
+(1) Nothing in these rules prevents a firm making allowance in the value of any permitted link or conditional permitted link for any notional tax loss associated with the relevant linked assets for the purposes of fair pricing. (2) In the FCA's view the Consumer Prices Index, as well as the Retail Prices Index, is a national index of retail prices and so may be used as an approved index for the purposes of COBS 21.3.1R (1) . Money-market instruments

@@ -1,0 +1,3 @@
+# COBS 20.2.6 (01/11/2007) - Rule
+
+Notwithstanding that a firm must aim to make maturity payments that fall within the relevant target range, a firm may make a maturity payment that falls outside the target range if it has a good reason to believe that at least 90% of maturity payments on with-profits policies in that group have fallen, or will fall, within the relevant target range.

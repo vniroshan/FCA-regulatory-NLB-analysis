@@ -1,0 +1,3 @@
+# COBS 18.12.23 (09/12/2019) - Rule
+
+An outcomes statement must include, as applicable, for the financial year of the firm : (1) the expected and actual default rate of all P2P agreements the firm has facilitated by risk category, by reference to the risk categories set out in the risk management framework , in line with the requirements in COBS 4.6 on past and future performance; (2) a summary of the assumptions used in determining expected future default rates; and (3) where the firm offered a target rate , the actual return achieved. Information: role of an operator of an electronic system in relation to lending

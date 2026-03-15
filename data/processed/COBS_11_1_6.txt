@@ -1,0 +1,3 @@
+# COBS 11.1.6 (03/01/2018) - Rule
+
+The section on best execution ( COBS 11.2A ) does not apply to a firm when: (1) executing orders: or (2) placing orders with other entities for execution: or (3) transmitting orders to other entities for execution; in relation to a spread-bet which is not a financial instrument , where the firm has not made a personal recommendation in relation to that spread-bet . Disapplication of best execution to CIS operators purchasing or selling own units

@@ -1,0 +1,3 @@
+# COBS 9.5.1 (01/04/2009) - Guidance
+
+A firm to which SYSC 9 applies is required to keep orderly records of its business and internal organisation (see SYSC 9 , General rules on record-keeping). Other firms are required to take reasonable care to establish and maintain such systems and controls as are appropriate to their business (see SYSC 3 , Systems and controls). The records may be expected to reflect the different effect of the rules in this chapter depending on whether the client is a retail client or a professional client : for example, in respect of the information about the client which the firm must obtain and whether the firm is required to provide a suitability report .

@@ -1,0 +1,3 @@
+# COBS 17.1.6 (01/08/2017) - Rule
+
+For contracts entered into or variations agreed on or after 1 August 2017, a rejection of a consumer policyholder's claim for breach of a condition or warranty (that is not subject to and within section 10 or 11 the Insurance Act 2015) is unreasonable unless the circumstances of the claim are connected to the breach.

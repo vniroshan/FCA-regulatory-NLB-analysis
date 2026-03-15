@@ -1,0 +1,3 @@
+# COBS 20.2.16 (01/04/2012) - Rule
+
+A firm must not, in so far as is reasonably practicable, make a market value reduction to the face value of the units of an accumulating with-profits policy unless: (1) the market value of the with-profits assets in the relevant with-profits fund is, or is expected to be, less than the assumed value of the assets on which the face value of the units of the policy has been based; and (2) the market value reduction is no greater than is necessary to reflect the impact of the difference in value referred to in (1) on the relevant payment out to the policyholder .

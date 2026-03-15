@@ -1,0 +1,3 @@
+# COBS 20.2.20 (01/11/2007) - Rule
+
+If, on a distribution, a firm incurs a tax liability on a transfer to shareholders, it must not attribute that tax liability to a with-profits fund , unless: (1) the firm can show that attributing the tax liability to that with-profits fund is consistent with its established practice; (2) that established practice is explained in the firm's PPFM ; and (3) that liability is not charged to asset shares. Requirement relating to distribution of an excess surplus

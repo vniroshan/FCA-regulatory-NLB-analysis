@@ -1,0 +1,3 @@
+# COBS 4.5.13 (01/12/2021) - Rule
+
+Where an authorised fund manager includes, in any communication about an authorised fund to which this rule applies, an indication of past performance for any authorised fund it manages, it must (in addition to complying with COBS 4.6.2R where applicable): (1) include the corresponding past performance record of any target benchmark or constraining benchmark referred to in the prospectus of the scheme ; and (2) not include an indication of past performance for any index, indices or similar factor that is not referred to in the prospectus of the scheme .

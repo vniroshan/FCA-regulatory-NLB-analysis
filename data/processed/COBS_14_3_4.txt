@@ -1,0 +1,3 @@
+# COBS 14.3.4 (03/01/2018) - Rule
+
+Where the risks associated with a designated investment composed of two or more different designated investments or services are likely to be greater than the risks associated with any of the components, a firm must provide an adequate description of the components of that designated investment and the way in which its interaction increases the risks.

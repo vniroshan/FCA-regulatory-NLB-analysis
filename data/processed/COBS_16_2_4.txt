@@ -1,0 +1,3 @@
+# COBS 16.2.4 (01/11/2007) - Guidance
+
+Where a firm executes an order in tranches, the firm may, where appropriate, indicate the trading time and the execution venue in a way that is consistent with this, such as, "multiple". In accordance with the client's best interests rule , a firm should provide additional information at the client's request.

@@ -1,0 +1,3 @@
+# COBS 12.2.18A (23/10/2025) - Rule
+
+A firm which produces or disseminates non-independent research must implement the measures set out in SYSC 10.1.11R(2) , in relation to the relevant persons involved in the production of the non-independent research and other relevant persons whose responsibilities or business interests may conflict with the interests of the persons to whom such research is disseminated.

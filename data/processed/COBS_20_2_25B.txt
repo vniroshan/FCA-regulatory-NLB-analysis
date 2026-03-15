@@ -1,0 +1,3 @@
+# COBS 20.2.25B (31/07/2009) - Rule
+
+A payment or transfer of liabilities made to correct an error and which has the effect of restoring a policyholder , or former policyholder , and the with-profits fund to the position they would have been in if the error had not occurred (a  rectification payment ), is not a payment of compensation or redress for the purposes of COBS 20.2.24 R .

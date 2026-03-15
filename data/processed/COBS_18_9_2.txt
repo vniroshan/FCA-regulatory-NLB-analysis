@@ -1,0 +1,3 @@
+# COBS 18.9.2 (01/01/2021) - Guidance
+
+Firms should note that the operator of an ICVC when it is undertaking scheme management activity will be subject to: (1) COBS 18.5.2R if the operator is a small authorised UK AIFM ; or (2) COBS 18.5A.3R if the operator is a full-scope UK AIFM ; or (3) COBS 18.5B.2R if the operator is a UCITS management company . COBS 18.10 Service companies

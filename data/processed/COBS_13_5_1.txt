@@ -1,0 +1,3 @@
+# COBS 13.5.1 (06/04/2014) - Rule
+
+A firm that communicates a projection for an in-force packaged product which is not a financial instrument : (1) must include a standardised deterministic projection ; (2) may also include a stochastic projection except that the most prominent projection must be a standardised deterministic projection ; and must follow the projection rules in COBS 13 Annex 2 .

@@ -1,0 +1,3 @@
+# COBS 20.2.18 (01/01/2016) - Rule
+
+A firm which is not a Solvency II firm must not make a distribution from a with-profits fund to any person who is not a with-profits policyholder , unless the whole of the cost of that distribution (including the cost of any obligations that will or may arise from the decision to make a distribution) can be met from the excess, if any, of the assets over the liabilities in that with-profits fund .

@@ -1,0 +1,3 @@
+# COBS 11.4.1 (03/01/2018) - Rule
+
+Unless a client expressly instructs otherwise, a firm must, in the case of a client limit order in respect of shares admitted to trading on a regulated market or traded on a trading venue which is not immediately executed under prevailing market conditions, take measures to facilitate the earliest possible execution of that order by making public immediately that client limit order in a manner which is easily accessible to other market participants. [ Note: article 28(2) of MiFID ]

@@ -1,0 +1,3 @@
+# COBS 2.3.2 (03/01/2018) - Rule
+
+A firm will satisfy the disclosure obligation under this section if it: (1) discloses the essential arrangements relating to the fee, commission or non-monetary benefit in summary form; (2) undertakes to the client that further details will be disclosed on request; and (3) honours the undertaking in (2). [ Note: article 29(2) of the UCITS implementing Directive ]

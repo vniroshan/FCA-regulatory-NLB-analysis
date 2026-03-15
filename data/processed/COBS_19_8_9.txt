@@ -1,0 +1,3 @@
+# COBS 19.8.9 (03/01/2018) - Rule
+
+A firm must calculate the transaction cost of buying or selling an investment as the difference between arrival price (AP) and execution price (EP) of that investment , multiplied by the number of units of, or in, the investment transacted, as follows: (1) AP and EP are determined in accordance with this section; (2) where an investment is purchased: transaction cost = (EP-AP) x (units); and (3) where an investment is sold: transaction cost = (AP-EP) x (units). Arrival Price (AP)

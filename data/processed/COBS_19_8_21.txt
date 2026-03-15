@@ -1,0 +1,3 @@
+# COBS 19.8.21 (01/04/2020) - Rule
+
+Subject to COBS 19.8.22R , a firm using an anti-dilution mechanism in connection with an arrangement or investment may factor this into the aggregate transaction costs calculation as follows: (1) where a levy is used, the monetary value of that levy may be subtracted from the aggregate transaction costs; and (2) where an adjustment is made by enabling further investment into or redemption from an investment , the value of the benefit accruing to the investment may be subtracted from the aggregate transaction costs.

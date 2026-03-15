@@ -1,0 +1,3 @@
+# COBS 4.10.1 (01/01/2016) - Guidance
+
+The rules in SYSC 3 (and also for Solvency II firms , the PRA Rulebook: Solvency II firms: Conditions Governing Business) and SYSC 4 require a firm that communicates with a client in relation to designated investment business , or communicates or approves a financial promotion , to put in place systems and controls or policies and procedures, or an effective internal control system, in order to comply with the rules in this chapter. Approving financial promotions

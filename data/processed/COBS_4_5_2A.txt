@@ -1,0 +1,3 @@
+# COBS 4.5.2A (01/02/2023) - Rule
+
+(1) This rule applies: (a) to a financial promotion communicated by way of a website, mobile application or other digital medium; and (b) where the format is such that, where relevant: (i) the name of the firm that approved or confirmed the compliance of the financial promotion ; or (ii) the date on which the financial promotion was approved , cannot reasonably be included in the financial promotion . (2) The information in (1)(b) may be provided on a webpage to which a link is clearly provided in the financial promotion . (3) The link in (2) must be in the format:  Approver FRN [ firm reference number of the firm that approved or confirmed the compliance of the financial promotion ]'.

@@ -1,0 +1,3 @@
+# COBS 13.4.1A (06/04/2020) - Rule
+
+(1) If COBS 14.2.1R(3B) , (3C) or (3D) applies, a key features illustration must also include the summary key information in COBS 13.4.7R . (2) There is no requirement to provide the summary key information in COBS 13.4.7R if the retail client proposes to withdraw their pension scheme funds in full reducing the value of their rights to zero. (3) Where (2) applies and a retail client subsequently does not withdraw their pension scheme funds in full reducing the value of their rights to zero, the firm must provide the client with the summary key information in COBS 13.4.7R . Exceptions

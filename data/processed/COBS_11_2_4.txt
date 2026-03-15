@@ -1,0 +1,3 @@
+# COBS 11.2.4 (03/01/2018) - Guidance
+
+If a firm provides a quote to a client and that quote would meet the firm's obligations to take all reasonable steps to obtain the best possible result for its clients if the firm executed that quote at the time the quote was provided, the firm will meet those same obligations if it executes its quote after the client accepts it, provided that, taking into account the changing market conditions and the time elapsed between the offer and acceptance of the quote, the quote is not manifestly out of date.

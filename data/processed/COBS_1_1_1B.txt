@@ -1,0 +1,3 @@
+# COBS 1.1.1B (30/04/2011) - Rule
+
+COBS 4.4.3 R , COBS 5 (Distance communications), COBS 15.2 (The right to cancel), COBS 15.3 (Exercising a right to cancel), COBS 15.4 (Effects of cancellation) and COBS 15 Annex 1 (Exemptions from the right to cancel) apply to a firm with respect to the activity of issuing electronic money as set out in those provisions. Application to TP firms and Gibraltar-based firms

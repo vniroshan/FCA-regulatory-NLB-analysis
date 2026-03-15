@@ -1,0 +1,3 @@
+# COBS 19.1.2E (01/10/2020) - Guidance
+
+(1) This guidance applies if a firm presents information in the appropriate pension transfer analysis : (a) that contains an indication of future performance; and (b) is produced by a financial planning tool or cash flow model that uses different assumptions to those shown in the key features illustration for the proposed arrangement . (2) A firm presenting the information in (1) should explain to the retail client why different assumptions produce different illustrative financial outcomes. Transfer value comparator

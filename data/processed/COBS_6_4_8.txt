@@ -1,0 +1,3 @@
+# COBS 6.4.8 (01/11/2007) - Guidance
+
+A disclosure made under this section should indicate the timing of any payment. For example, if a firm exchanges its right to future commission payments for a lump sum, whether by way of a loan or other commercial arrangement, it should disclose the amount of commission receivable by it that has been exchanged for the lump sum.

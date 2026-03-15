@@ -1,0 +1,3 @@
+# COBS 18.12.15 (09/12/2019) - Guidance
+
+To be able to comply with COBS 18.12.14R , a firm should use appropriate data and robust modelling. The data may be the firm s own or may be sourced from third parties. Modelling could include the firm s credit risk assessment of all borrowers under P2P agreements included in the P2P portfolio , taking into account the expected losses and the variability of losses through the cycle, and the price of such agreements as calculated in accordance with COBS 18.12.12R .

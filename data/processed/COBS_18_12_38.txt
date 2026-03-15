@@ -1,0 +1,3 @@
+# COBS 18.12.38 (09/12/2019) - Rule
+
+A firm which offers a contingency fund must make public on a quarterly basis the following facts about how the fund is performing: (1) the size of the fund compared to total amounts outstanding on P2P agreements relevant to the contingency fund ; (2) what proportion of outstanding borrowing under P2P agreements has been paid using the contingency fund ; and (3) a firm must: (a) only include the actual amount of money held in the contingency fund at the relevant time, net of any liabilities or pay outs agreed but not yet paid; and (b) not include any amounts due to be paid into the contingency fund that have not yet been paid into it. Past performance

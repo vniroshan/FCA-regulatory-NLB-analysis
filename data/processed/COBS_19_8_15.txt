@@ -1,0 +1,3 @@
+# COBS 19.8.15 (03/01/2018) - Rule
+
+A firm must, in relation to a transaction involving foreign exchange, determine the arrival price using a reasonable estimate of the consolidated price rather than the price available from a single counterparty or foreign exchange platform, even if an agreement exists to undertake all foreign exchange transactions with a single counterparty. Arrival Price (AP): supplemental provision for over the counter bond transactions

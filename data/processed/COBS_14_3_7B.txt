@@ -1,0 +1,3 @@
+# COBS 14.3.7B (09/12/2019) - Guidance
+
+When complying with the information requirements set out in this chapter and other parts of the FCA Handbook , firms advising on a P2P agreement or a P2P portfolio may also wish to consider providing to retail clients any other information that an operator of an electronic system in relation to lending must disclose in accordance with COBS 18.12 .

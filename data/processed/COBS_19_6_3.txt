@@ -1,0 +1,3 @@
+# COBS 19.6.3 (06/04/2015) - Guidance
+
+(1) In this section, where express agreement is required by a rule , the FCA would expect firms to take active steps to obtain the informed, active consent of the affected member(s) of the qualifying scheme , and to have that consent in writing in a durable medium , capable of being produced or reproduced when requested by the FCA . (2) The FCA does not consider the following to amount to express agreement (this list is not exhaustive): (a) a member receiving a communication stating that by becoming or continuing to be a member of the scheme, the member has agreed to a particular service; (b) a member being invited to click on a box to opt-out through a website link. Default arrangements: charging structures and restrictions

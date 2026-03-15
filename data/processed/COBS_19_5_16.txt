@@ -1,0 +1,3 @@
+# COBS 19.5.16 (01/04/2020) - Rule
+
+The administration charges and transaction costs information in the IGC s annual report referred to in COBS 19.5.5R(6)(g) must, in relation to each relevant scheme : (1) at a minimum, include the costs and charges for each default arrangement; (2) explain how a relevant scheme member can access the costs and charges information for each default arrangement and each alternative fund option that a member is able to select, including providing a link to the website required by COBS 19.5.13R(2) ; and (3) be published alongside any information in the IGC s annual report relating to the relevant scheme s default investment strategy and value for members.

@@ -1,0 +1,3 @@
+# COBS 18.9.1 (10/06/2019) - Rule
+
+(1) The financial promotion rules in COBS apply to an ICVC , except that COBS 4.13 (UCITS) applies only to an ICVC that is a UCITS scheme . (2) COBS 14.2 (Providing product information to clients) applies to an ICVC that is a UCITS scheme . (3) COBS 2.2B (SRD requirements) applies to an ICVC that is a UCITS scheme without a separate management company .

@@ -1,0 +1,3 @@
+# COBS 19.11.28 (30/03/2023) - Rule
+
+Where a firm is required to provide pension dashboard view data under COBS 19.11.15R(2) , it must provide the value data immediately after the pensions dashboard view request is received, unless the situations set out in COBS 19.11.29R or COBS 19.11.30R apply, in which case the timescales set out in those rules apply.

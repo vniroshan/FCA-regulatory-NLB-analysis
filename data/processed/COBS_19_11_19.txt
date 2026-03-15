@@ -1,0 +1,3 @@
+# COBS 19.11.19 (30/03/2023) - Rule
+
+The information about the relevant pension scheme referred to in COBS 19.11.18R(2) must include: (1) the name of the relevant pension scheme ; (2) a description of the types of benefit provided under the relevant pension scheme to the relevant pension scheme member ; (3) whether the relevant pension scheme member is an active pension scheme member or a deferred pension scheme member or a pension credit member ; and (4) the date when the relevant pension scheme member became a member of the relevant pension scheme .

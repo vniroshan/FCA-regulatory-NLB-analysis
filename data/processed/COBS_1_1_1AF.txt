@@ -1,0 +1,3 @@
+# COBS 1.1.1AF (23/10/2025) - Guidance
+
+The effect of COBS 1.1.1AER is that a rule in this sourcebook only applies to a firm when selling, or advising a client in relation to, a structured deposit if that rule : (1) would apply to the firm in relation to MiFID, equivalent third country or optional exemption business ; and (2) derives from MiFID or its implementing measures. Electronic money

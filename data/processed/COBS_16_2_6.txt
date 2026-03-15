@@ -1,0 +1,3 @@
+# COBS 16.2.6 (03/01/2018) - Rule
+
+A firm need not despatch a confirmation if: (1) the firm has agreed with the client (in the case of a retail client , in writing and with the client's informed consent) that confirmations need not be supplied, either generally or in specified circumstances; or (2) the designated investment is a life policy , stakeholder pension scheme or a personal pension scheme (other than a SIPP ); or (3) the designated investment is held within a CTF and the statement provided under the CTF Regulations includes the information that would have been contained in a confirmation under this section (other than information that has since become irrelevant). Record keeping: occasional reporting

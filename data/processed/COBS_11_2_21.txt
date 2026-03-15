@@ -1,0 +1,3 @@
+# COBS 11.2.21 (03/01/2018) - Guidance
+
+A firm should not induce a client to instruct it to execute an order in a particular way, by expressly indicating or implicitly suggesting the content of the instruction to the client , when the firm ought reasonably to know that an instruction to that effect is likely to prevent it from obtaining the best possible result for that client . However, this should not prevent a firm inviting a client to choose between two or more specified trading venues, provided that those venues are consistent with the execution policy of the firm . Information about the order execution policy

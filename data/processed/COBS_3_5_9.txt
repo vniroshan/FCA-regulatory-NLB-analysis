@@ -1,0 +1,3 @@
+# COBS 3.5.9 (03/01/2018) - Rule
+
+(1) If a firm becomes aware that a client no longer fulfils the initial conditions that made it eligible for categorisation as an elective professional client , the firm must take the appropriate action. (2) Where the appropriate action involves re-categorising that client as a retail client , the firm must notify that client of its new categorisation. [ Note: fourth paragraph of section II.2 of annex II to MiFID ] COBS 3.6 Eligible counterparties

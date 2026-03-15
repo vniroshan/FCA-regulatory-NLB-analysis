@@ -1,0 +1,3 @@
+# COBS 14.2.10 (01/01/2018) - Guidance
+
+(1) [deleted] (2) The FCA would regard a decision to subscribe to a regular monthly savings plan as a single investment decision for the purpose of COBS 14.2.9AR (2)(a) . However, a subsequent decision by the client to increase the amount of the regular contributions to be invested in units of a particular scheme or to direct the contributions to a different scheme , would in each case constitute a new transaction. Exception: successive operations

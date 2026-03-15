@@ -1,0 +1,3 @@
+# COBS 3.5.3A (03/01/2018) - Guidance
+
+(1) As a result of COBS 3.5.3BR and COBS 3.5.3ER a firm should always assess a local public authority or municipality against a  quantitative test  to treat it as an elective professional client , regardless of whether the firm intends to conduct business involving MiFID or equivalent third country business or other regulated activities subject to COBS 3 . (2) The  quantitative test  that a firm should use depends on the application of COBS 3.5.3BR (which applies for UK clients ) and COBS 3.5.3ER (which applies for non- UK clients ).

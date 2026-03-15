@@ -1,0 +1,3 @@
+# COBS 11.2.13 (03/01/2018) - Guidance
+
+A firm would be considered to structure or charge its commissions in a way which discriminates unfairly between execution venues if it charges a different commission or spread to clients for execution on different execution venues and that difference does not reflect actual differences in the cost to the firm of executing on those venues. Requirement for order execution arrangements including an order execution policy

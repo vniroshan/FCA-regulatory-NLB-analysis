@@ -1,0 +1,3 @@
+# COBS 21.3.18 (03/07/2023) - Guidance
+
+The assessment in COBS 21.3.16R(2) , in relation to a linked fund which is included in a default or similar arrangement for a pension scheme, would include ongoing consideration of: (1) whether the investment risks of any conditional permitted links remain suitable and appropriate for a particular cohort of linked policyholders , including as that cohort moves toward retirement; and (2) where the linked fund contains conditional permitted long-term asset funds or conditional permitted illiquid assets , the total exposure of the default arrangement to those investments .

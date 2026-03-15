@@ -1,0 +1,3 @@
+# COBS 4.15.2 (31/07/2024) - Rule
+
+A firm must not communicate or approve a financial promotion relating to an OFR recognised scheme unless the financial promotion clearly states that: (1) the scheme is authorised overseas , but not in the United Kingdom ; (2) (subject to COBS 4.15.3R ) the Financial Ombudsman Service is unlikely to be able to consider complaints related to the scheme , its operator or its depositary ; (3) any claims for losses relating to the operator and the depositary of the scheme are unlikely to be covered under the compensation scheme ; and (4) a prospective investor should consider getting financial advice before deciding to invest and should see the prospectus of the scheme for more information.

@@ -1,0 +1,3 @@
+# COBS 18.2.7 (01/11/2007) - Rule
+
+The duty to provide best execution does not apply where: (1) the firm has agreed with a professional client that it does not owe a duty of best execution to him; or (2) the firm relies on another person to whom it passes a customer order for execution to provide best execution, but only if it has taken reasonable care to ensure that he will do so. Providing best execution

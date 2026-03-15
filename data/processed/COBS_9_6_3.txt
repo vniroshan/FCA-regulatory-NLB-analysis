@@ -1,0 +1,3 @@
+# COBS 9.6.3 (01/11/2007) - Rule
+
+A range of stakeholder products : (1) may include more than one deposit-based stakeholder product ; (2) may include the stakeholder products of more than one stakeholder product provider; (3) must not include any more than one: (a) CIS stakeholder product or linked life stakeholder product ; or (b) stakeholder CTF ; or (c) stakeholder pension scheme .

@@ -1,0 +1,3 @@
+# COBS 20.2.32 (01/01/2016) - Rule
+
+Unless COBS 20.2.32A R applies, a firm carrying on with-profits business must not: (1) make a loan to a connected person using assets in a with-profits fund ; or (2) give a guarantee to, or for the benefit of, a connected person , where the guarantee will be backed using assets in a with-profits fund ; unless that loan or guarantee: (3) will be on commercial terms; (4) will, in the reasonable opinion of the firm's senior management, be beneficial to the with-profits policyholders in the relevant with-profits fund ; and (5) will not, in the reasonable opinion of the firm's senior management, expose those policyholders to undue credit or group risk.

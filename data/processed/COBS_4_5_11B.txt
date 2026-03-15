@@ -1,0 +1,3 @@
+# COBS 4.5.11B (01/12/2021) - Guidance
+
+As a result of COBS 4.5.11AR , COBS 4.5.12R to COBS 4.5.15R would not normally be expected to apply to administrative communications if those communications do not refer in any way to the aims of an authorised fund or describe the benefits or risks of investing in it. Examples of such communications might include contract notes that simply set out details of the unitholder s purchase or redemption of units , statements of income distributions or accumulations, and confirmations of a change of unitholder registration details.

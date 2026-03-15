@@ -1,0 +1,3 @@
+# COBS 20.2.35 (01/01/2016) - Guidance
+
+When a firm , other than a Solvency II firm , determines its investment strategy, and the acceptable level of risk within that strategy, it should take into account: (1) the extent of the guarantee in its with-profits policies ; (2) any representation that it has made to its with-profits policyholders ; (3) its established practice; and (4) the amount of capital support available.

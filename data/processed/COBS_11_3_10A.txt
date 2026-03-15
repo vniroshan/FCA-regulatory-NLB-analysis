@@ -1,0 +1,3 @@
+# COBS 11.3.10A (23/10/2025) - Rule
+
+(1) Where a firm aggregates a client order with a transaction for own account and the aggregated order is partially executed, it must allocate the related trades to the client in priority to the firm . (2) Where a firm aggregates a client order with a transaction for own account and the aggregated order is partially executed, it must allocate the related trades to the client in priority to the firm . Where the firm is able to demonstrate on reasonable grounds that without the combination it would not have been able to carry out the order on such advantageous terms, or at all, it may allocate the transaction for own account proportionally, in accordance with its order allocation policy referred to in COBS 11.3.7AR(3) .

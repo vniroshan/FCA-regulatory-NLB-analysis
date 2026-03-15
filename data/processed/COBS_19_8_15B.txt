@@ -1,0 +1,3 @@
+# COBS 19.8.15B (01/04/2020) - Rule
+
+Where a bond transaction is executed on an over the counter basis after either a bid price or an offer price has been obtained, the arrival price must be estimated as follows: (1) by reference to the bid/offer spread on transactions in bonds with similar characteristics to the bond in question; or (2) by reference to a composite of indicative bid and offer quotes; or (3) by any other reasonable method. Execution Price (EP)

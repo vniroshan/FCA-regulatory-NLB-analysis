@@ -1,0 +1,3 @@
+# COBS 3.7.2 (03/01/2018) - Guidance
+
+It is the responsibility of a professional client or eligible counterparty to ask for a higher level of protection when it deems it is unable to properly assess or manage the risks involved. [ Note: third paragraph of section I and fourth paragraph of section II.2 of annex II to MiFID ]

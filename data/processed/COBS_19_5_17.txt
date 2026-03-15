@@ -1,0 +1,3 @@
+# COBS 19.5.17 (01/04/2020) - Rule
+
+The annual communication referred to in COBS 19.5.5R(9) must: (1) include a brief description of the most recent transaction costs and administration charges information that has been published in accordance with COBS 19.5.13R , and an explanation of how that information is relevant to the relevant scheme member; and (2) explain how a relevant scheme member can access the information referred to in (1), including providing a link to the website required by COBS 19.5.13R(2) .

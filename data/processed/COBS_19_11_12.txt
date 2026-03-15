@@ -1,0 +1,3 @@
+# COBS 19.11.12 (30/03/2023) - Rule
+
+Where there is a positive match relating to a pensions dashboard user who is or could be a relevant pension scheme member , a firm must: (1) immediately create a pension identifier ; (2) register the pension identifier with the Money and Pensions Service in accordance with technical pensions dashboard standards ; and (3) store information that indicates whether the pension identifier relates to a match made or a possible match .

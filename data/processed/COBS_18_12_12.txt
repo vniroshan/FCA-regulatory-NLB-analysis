@@ -1,0 +1,3 @@
+# COBS 18.12.12 (09/12/2019) - Rule
+
+To determine a fair and appropriate price for a P2P agreement the firm must at least ensure: (1) the price is reflective of the risk profile of the loan; and (2) the firm has taken into account: (a) the time value of money; and (b) the credit spread of the P2P agreement .

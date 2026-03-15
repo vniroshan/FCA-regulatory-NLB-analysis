@@ -1,0 +1,3 @@
+# COBS 11.3.4 (03/01/2018) - Rule
+
+Where a management company executes the order itself in the course of providing collective portfolio management services, it must take all reasonable steps to ensure that any client financial instruments or client funds received in settlement of that executed order are promptly and correctly delivered to the account of the appropriate UCITS scheme . [ Note: article 27(1) third paragraph of the UCITS implementing Directive ] Settlement of executed orders

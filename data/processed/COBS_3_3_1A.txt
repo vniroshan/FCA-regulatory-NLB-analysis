@@ -1,0 +1,3 @@
+# COBS 3.3.1A (23/10/2025) - Rule
+
+(1) A firm must notify a new client , and any existing client that the firm has newly categorised as required by this chapter, of their categorisation as a retail client , a professional client or an eligible counterparty in accordance with this chapter. (2) A firm must inform a client in a durable medium about: (a) any right that client has to request a different categorisation; and (b) any limitations to the level of client protection that a different categorisation would entail.

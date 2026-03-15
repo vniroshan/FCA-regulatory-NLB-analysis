@@ -1,0 +1,3 @@
+# COBS 19.11.14 (30/03/2023) - Rule
+
+Where a positive match or a possible match is made but the relevant pension scheme member subsequently ceases to be a relevant pension scheme member , the firm must de-register the pensions identifier from the Money and Pensions Service as soon as possible. Responding to view requests and requirement to provide view data
